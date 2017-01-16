@@ -3,7 +3,7 @@ Welcome to the MCMergeManager wiki!
 - Have some scouts scout our own drive team during practice to find bugs in the app.
 - Have a scout training night before our first event.
 
-## List of data to collect (V1 first pass)
+## List of data to collect (V1.01 first pass)
 - Gears:
     - How many gears delivered per match
     - secs / cycle
@@ -25,6 +25,9 @@ Welcome to the MCMergeManager wiki!
 - Climb:
     - failed attempts
     - time
+- Post Game
+    - Climb
+        - Easy removal Y/N
 - Autonomous
 - Defense skill
 - Deadness
