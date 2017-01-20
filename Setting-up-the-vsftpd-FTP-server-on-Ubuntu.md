@@ -3,6 +3,9 @@ guide to come
 
 wow, this formatting sucks, figure that out later.
 
+Guide that I followed for setting up vsftpd server on Ubuntu Linux:
+https://www.digitalocean.com/community/tutorials/how-to-set-up-vsftpd-for-a-user-s-directory-on-ubuntu-16-04
+
 
 Contents of `/etc/vsftpd.conf`:
 
