@@ -3,7 +3,7 @@
 
 Contents of `/etc/vsftpd.conf`:
 
-`# Example config file /etc/vsftpd.conf
+```# Example config file /etc/vsftpd.conf
 #
 # The default compiled in settings are fairly paranoid. This sample file
 # loosens things up a bit, to make the ftp daemon more usable.
@@ -173,4 +173,4 @@ port_enable=YES
 pasv_address=35.165.119.187
 
 # Apparently there are known bugs with vsftpd with ubuntu linux's seccomp security module, so let's disable it.
-seccomp_sandbox=NO`
+seccomp_sandbox=NO```
