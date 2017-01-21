@@ -214,4 +214,4 @@ wow, this formatting sucks, switch it to 4-space indent?
     # Grab the VM's external EC2 static IP address so that vsftpd can tell clients which address to use for passive connections.
     pasv_address=35.165.119.187
     # Apparently there are known bugs with vsftpd with ubuntu linux's seccomp security module, so let's disable it.
-seccomp_sandbox=NO
+    seccomp_sandbox=NO
