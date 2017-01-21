@@ -15,6 +15,16 @@ _**Warning:** AWS is not a consumer service, it's meant for hosting the backends
 
 ### Creating a new instance
 
+In the EC2 Console, on the left-hand navigation pane, select `Instances > Instances` and then `Launch Instance`. Walk through the wizard, create an ssh key (instructions needed?), and select either size `t2.nano` or `t2.micro` (both are within the "free tier" for the first 12 months).
+
+### Connecting to your new instance
+
+My laptop runs linux, so I just open a terminal and type:
+
+    ssh -i "~/.ssh/ScoutingFTP.pem" ubuntu@ec2-35-165-119-187.us-west-2.compute.amazonaws.com
+
+For people running Windows, go download the ssh client called PuTTY (http://www.putty.org/) and google how to get as ssh key loaded in.
+
 Guide that I followed for setting up vsftpd server on Ubuntu Linux:
 https://www.digitalocean.com/community/tutorials/how-to-set-up-vsftpd-for-a-user-s-directory-on-ubuntu-16-04
 
