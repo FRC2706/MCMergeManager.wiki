@@ -2,11 +2,13 @@
 
 As part of our Android app scouting the FIRST Robotics game Steamworks, we need an FTP server somewhere in the cloud for storing photos of other teams, and syncing them between devices. This is a step-by-step guide documenting how we did it in case we ever need to re-build it, or another team wants to set one up.
 
-## Amazon Web Services - Elastic Compute Cloud (AWS EC2)
+## Why we chose Amazon Web Services - Elastic Compute Cloud (AWS EC2)
 
 We considered all our options for getting an FTP server in the cloud - running it on someone's home computer, using the free one that comes with our team's website hosting, the various online FTP services for $5 / year. The trial-by-fire for the FTP server will come during the scouting pick-list meeting at competition when we estimate that 15 - 20 phones and laptops will all need to sync around 500 mb of jpgs all at the same time. We suspect that none of the options listed above would be able to handle the traffic spike, which leads us to hosting our own FTP server on AWS. This option requires an hour or two of setup (ie the steps in this guide) and we estimate it will cost around $30 for the season.
 
+### Setting up your AWS EC2 account:
 
+Creating a new account on AWS is easy; go to https://aws.amazon.com/ec2/ and click `Create an AWS Account` in the upper-right corner. The process is straight-forward and takes about 30 minutes.
 
 
 wow, this formatting sucks, figure that out later.
