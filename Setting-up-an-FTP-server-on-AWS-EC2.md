@@ -1,4 +1,4 @@
-## Our use case for an FTP server
+## Why we need an FTP server
 
 As part of our Android app scouting the FIRST Robotics game Steamworks, we need an FTP server somewhere in the cloud for storing photos of other teams, and syncing them between devices. This is a step-by-step guide documenting how we did it in case we ever need to re-build it, or another team wants to set one up.
 
@@ -8,8 +8,12 @@ We considered all our options for getting an FTP server in the cloud - running i
 
 ### Setting up your AWS EC2 account:
 
-Creating a new account on AWS is easy; go to https://aws.amazon.com/ec2/ and click `Create an AWS Account` in the upper-right corner. The process is straight-forward and takes about 30 minutes.
+Creating a new account on AWS is easy; go to https://aws.amazon.com/ec2/ and click `Create an AWS Account` in the upper-right corner. Account creation is straight-forward and takes about 30 minutes.
 
+_**Warning:** AWS is not a consumer service, it's meant for hosting the backends of very large web apps. There are horror stories of people experimenting with the settings (aka "Ooo, what does this do?") and getting a $3,000 bill at the end of the month._
+
+
+### Creating a new instance
 
 wow, this formatting sucks, figure that out later.
 
