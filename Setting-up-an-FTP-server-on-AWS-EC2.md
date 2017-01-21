@@ -197,7 +197,6 @@ wow, this formatting sucks, switch it to 4-space indent?
     # encrypted connections.
     rsa_private_key_file=/etc/ssl/private/ssl-cert-snakeoil.key
 
-
     user_sub_token=$USER
     local_root=/home/$USER/ftp
 
