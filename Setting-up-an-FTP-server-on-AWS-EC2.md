@@ -208,12 +208,11 @@ wow, this formatting sucks, switch it to 4-space indent?
     # Note: if enabling passive mode, you need to add these ports to the incoming network rules in the firewall / EC2 console.
     #pasv_enable=NO
     pasv_enable=YES
-   pasv_min_port=40000
-   pasv_max_port=41000
-   port_enable=YES
+    pasv_min_port=40000
+    pasv_max_port=41000
+    port_enable=YES
 
     # Grab the VM's external EC2 static IP address so that vsftpd can tell clients which address to use for passive connections.
     pasv_address=35.165.119.187
-
     # Apparently there are known bugs with vsftpd with ubuntu linux's seccomp security module, so let's disable it.
 seccomp_sandbox=NO
