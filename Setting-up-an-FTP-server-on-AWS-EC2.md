@@ -15,13 +15,13 @@ _**Warning:** AWS is not a consumer service, it's meant for hosting the backends
 
 ### Creating a new instance
 
-wow, this formatting sucks, figure that out later.
-
 Guide that I followed for setting up vsftpd server on Ubuntu Linux:
 https://www.digitalocean.com/community/tutorials/how-to-set-up-vsftpd-for-a-user-s-directory-on-ubuntu-16-04
 
 
 Contents of `/etc/vsftpd.conf`:
+
+wow, this formatting sucks, switch it to 4-space indent?
 
 ```# Example config file /etc/vsftpd.conf
 #
