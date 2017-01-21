@@ -10,7 +10,7 @@ We considered all our options for getting an FTP server in the cloud - running i
 
 Creating a new account on AWS is easy; go to https://aws.amazon.com/ec2/ and click `Create an AWS Account` in the upper-right corner. Account creation is straight-forward and takes about 30 minutes.
 
-_**Warning:** AWS is not a consumer service, it's meant for hosting the backends of very large web apps. There are horror stories of people experimenting with the settings (aka "Ooo, what does this do?") and getting a $3,000 bill at the end of the month._
+_**Warning:** AWS is not a consumer service, it's meant for hosting the backends of very large web apps. There are horror stories of people experimenting with the settings (aka "Ooo, what does this do?") and getting a $3,000 bill at the end of the month. AWS can be very cheap if used properly, but you need to be careful. We suggest sticking to instances of size `t2.nano` or `t2.micro` and bumping them up to something larger only for periods where you are expecting more traffic (like competition weekend)._
 
 
 ### Creating a new instance
