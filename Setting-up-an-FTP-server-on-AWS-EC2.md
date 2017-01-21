@@ -1,3 +1,7 @@
+# Setting up an FTP Server on AWS EC2
+
+## Our use case for an FTP server
+
 As part of our Android app scouting the FIRST Robotics game Steamworks, we need an FTP server somewhere in the cloud for storing photos of other teams, and syncing them between devices. This is a step-by-step guide documenting how we did it in case we ever need to re-build it, or another team wants to set one up.
 
 # Amazon Web Services - Elastic Compute Cloud (AWS EC2)
