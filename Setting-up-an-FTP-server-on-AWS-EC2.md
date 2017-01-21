@@ -46,7 +46,7 @@ Contents of our `/etc/vsftpd.conf`:
 
 wow, this formatting sucks, switch it to 4-space indent?
 
-   # Example config file /etc/vsftpd.conf
+    # Example config file /etc/vsftpd.conf
     #
     # The default compiled in settings are fairly paranoid. This sample file
     # loosens things up a bit, to make the ftp daemon more usable.
