@@ -11,6 +11,8 @@ Welcome to the MCMergeManager wiki!
     - pickups:
         - wall
         - ground
+        - other
+
     - which lift
 - Balls:
     - high goal
