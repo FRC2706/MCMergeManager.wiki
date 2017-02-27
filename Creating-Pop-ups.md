@@ -41,7 +41,7 @@ The first thing you will want to do is create a fragment. "What is a fragment?" 
     }
 
 
-}` 
+ 
 
 This is stripped down example from BallShootingFragment.class, just be sure to change BallShootingFragment to your class name.
 
