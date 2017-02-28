@@ -4,7 +4,7 @@ The first thing you will want to do is create a fragment. "What is a fragment?" 
 
 ## Create a class 
 
-``public class BallShootingFragment extends DialogFragment{`
+`public class BallShootingFragment extends DialogFragment{`
 
 
     `public BallShootingFragment() {`
@@ -37,8 +37,8 @@ The first thing you will want to do is create a fragment. "What is a fragment?" 
     `@Override`
     `public void onCancel(DialogInterface dialog) {`
         `super.onCancel(dialog);`
-//        listener.editNameDialogCancel(this);`
-    }
+`//        listener.editNameDialogCancel(this);`
+    `}`
 
 
  
