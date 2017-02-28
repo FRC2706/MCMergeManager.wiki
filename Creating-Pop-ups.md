@@ -32,13 +32,13 @@ The first thing you will want to do is create a fragment. "What is a fragment?" 
 
     `@Override`
     `public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {`
-        `super.onViewCreated(view, savedInstanceState);`
+       `super.onViewCreated(view, savedInstanceState);`
         `final DialogFragment me = this;`
     `@Override`
     `public void onCancel(DialogInterface dialog) {`
         `super.onCancel(dialog);`
-`//        listener.editNameDialogCancel(this);`
-    `}`
+//        listener.editNameDialogCancel(this);`
+    }
 
 
  
