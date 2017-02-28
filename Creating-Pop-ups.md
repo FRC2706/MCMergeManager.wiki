@@ -4,41 +4,41 @@ The first thing you will want to do is create a fragment. "What is a fragment?" 
 
 ## Create a class 
 
-`public class BallShootingFragment extends DialogFragment{
+``public class BallShootingFragment extends DialogFragment{`
 
 
-    public BallShootingFragment() {
-        // Empty constructor is required for DialogFragment
-        // Make sure not to add arguments to the constructor
-        // Use `newInstance` instead as shown below
-    }
+    `public BallShootingFragment() {`
+        `// Empty constructor is required for DialogFragment`
+        `// Make sure not to add arguments to the constructor`
+        `// Use `newInstance` instead as shown below`
+    `}`
 
-    public static BallShootingFragment newInstance(String title, FragmentListener listener) {
-        BallShootingFragment frag = new BallShootingFragment();
-        Bundle args = new Bundle();
-        args.putString("title", title);
-        frag.setArguments(args);
-        frag.listener = listener;
-        frag.ballsHeld = ballsHeld;
-        return frag;
-    }
+    `public static BallShootingFragment newInstance(String title, FragmentListener listener) {`
+        `BallShootingFragment frag = new BallShootingFragment();`
+        `Bundle args = new Bundle();`
+        `args.putString("title", title);`
+        `frag.setArguments(args);`
+        `frag.listener = listener;`
+        `frag.ballsHeld = ballsHeld;`
+        `return frag;`
+    `}`
 
-    @Override
-   public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
-        View v = inflater.inflate(R.layout.fragment_ball_scoring, container);
+    `@Override`
+   `public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {`
+        `View v = inflater.inflate(R.layout.fragment_ball_scoring, container);`
 
-        return v;
-    }
+        `return v;`
+    `}`
 
-    @Override
-    public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
-        super.onViewCreated(view, savedInstanceState);
-        final DialogFragment me = this;
-    @Override
-    public void onCancel(DialogInterface dialog) {
-        super.onCancel(dialog);
-//        listener.editNameDialogCancel(this);
-    }
+    `@Override`
+    `public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {`
+        `super.onViewCreated(view, savedInstanceState);`
+        `final DialogFragment me = this;`
+    `@Override`
+    `public void onCancel(DialogInterface dialog) {`
+        `super.onCancel(dialog);`
+`//        listener.editNameDialogCancel(this);`
+    `}`
 
 
  
