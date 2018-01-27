@@ -9,3 +9,4 @@
 9. Variable names do not have to follow a certain rule, but make them sensible and not super long
 10. Constant variables (static final) should be all capital letters with underscores 
 11. With variables camel casing is the way 
+12. Java methods that handle GUI events should be named `on<item><action>()`, for example `onTakePictureBtnClicked()` or `onTeamNumPopupExit()`. (This makes it easy to find things in the sidebar)
