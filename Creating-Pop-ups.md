@@ -65,6 +65,7 @@ Button openClimbingFrag = (Button) findViewById(R.id.startedClimbingButton);
                 showClimbing();
             }
         });
+}
 ~~~~
 Your Pop-up should display now. If anything does not work or you have further questions, please consult Mike O or Justin T.
 
