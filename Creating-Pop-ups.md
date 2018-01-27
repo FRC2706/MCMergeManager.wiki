@@ -48,7 +48,7 @@ This is stripped down example from BallShootingFragment.class, just be sure to c
 
 ## Adding a button the teleop page
 
-Next, you will want to create a button on the teleop scouting page. Once complete, add something like this to TeleopScouting.class.
+Next, you will want to create a button on your page. Once complete, add something like this to your class.
 ~~~~
 private void showClimbing() {
         FragmentManager fm = getFragmentManager();
